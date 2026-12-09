@@ -1,0 +1,1013 @@
+body {
+    font-family: 'Inter', sans-serif;
+    letter-spacing: -1px;
+}
+
+
+.panel-btn {
+    border: 2px solid #000;
+    border-radius: 50px;
+    padding: 8px 20px;
+    font-weight: 600;
+    background: #fff;
+}
+.panel-btn-2 {
+    border: 2px solid #000;
+    border-radius: 70px;
+    padding: 8px 20px;
+    font-weight: 600;
+    background: #fff;
+}
+
+
+.panel-btn:hover {
+    color: #a4a6ef;
+}
+
+
+.section-gap {
+    margin-top: 40px !important;
+}
+
+.header-title {
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.purple-panel {
+    margin: 0 auto;
+    background: #A4A6EF;
+    padding: 40px 40px;
+    border-radius: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.purple-panel-2 {
+    display: flex;
+    justify-content: center;
+    background: #A4A6EF;
+    padding: 30px 30px;
+    border-radius: 50px;
+}
+
+.purple-text {
+    color: white;
+    font-size: 35px;
+    font-weight: 600;
+    max-width: 700px;
+    line-height: 1.3;
+    letter-spacing: -1px;
+}
+
+.purple-text-2 {
+    color: white;
+    font-size: 35px;
+    font-weight: 600;
+    max-width: 700px;
+    line-height: 1.3;
+    letter-spacing: -1px;
+}
+
+.purple-text-3 {
+    color: black;
+}
+
+.price {
+    color: white;
+    font-size: 33px;
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+
+.white-panel {
+    flex-direction: column;
+    min-height: 190px;
+    padding: 25px 40px;
+    background: white;
+    border: 2px solid black;
+    border-radius: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.white-panel-2 {
+    flex-direction: column;
+    min-height: 190px;
+    padding: 25px 40px;
+    background: white;
+    border: 2px solid black;
+    border-radius: 70px;
+    display: flex;
+    justify-content: space-between;
+    line-height: 1.2;
+
+}
+
+.white-panel-3 {
+    display: flex;
+    flex-direction: column;
+    min-height: 190px;
+    padding: 25px 40px;
+    background: white;
+    border: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+    line-height: 1.2;
+
+
+}
+
+.white-panel-5 {
+    min-height: 130px;
+    padding: 25px 40px;
+    background: #A4A6EF;
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-between;
+    line-height: 1.2;
+    margin: 0 10px;
+
+}
+
+.white-panel-4 {
+
+    display: flex;
+    align-items: center;
+}
+
+.avd_1 {
+    margin-top: 25px;
+}
+
+.white-panel-6 {
+    flex-direction: column;
+    padding: 40px 60px;
+    background: white;
+    border: 2px solid black;
+    border-radius: 70px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+
+}
+
+.white-panel-6 * {
+    margin: 0;
+}
+
+
+.black-text {
+    font-size: 35px;
+    font-weight: 700;
+
+}
+
+.btn-base {
+    background: #A4A6EF;
+    color: white;
+    border: none;
+    padding: 20px 45px;
+    font-size: 31px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+
+.btn-base:hover {
+    opacity: 0.85;
+}
+
+
+.btn-book-2 {
+    padding: 25px 45px;
+    font-size: 38px;
+}
+
+.btn-book-3 {
+    display: flex;
+
+    font-size: 38px;
+    background: #A4A6EF;
+    color: white;
+    border: none;
+    padding: 20px 45px;
+    font-size: 31px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+
+.btn-book-3:hover {
+    opacity: 0.85;
+}
+
+.specs-icon {
+    margin-top: 25px;
+}
+
+.white-panel-3 .spec-label {
+    margin-top: 25px;
+}
+
+
+
+.specs-list {
+    width: 100%;
+}
+
+.spec-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 6px;
+    font-size: 20px;
+}
+
+.spec-item-2 {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+    font-size: 20px;
+}
+
+.spec-label {
+    margin-right: 10px;
+    font-size: 23px;
+}
+
+.spec-dots {
+    flex: 1;
+    border-bottom: 3px dotted #000;
+    margin: 0 10px;
+    position: relative;
+    top: -5px;
+}
+
+.spec-value {
+    margin-left: 10px;
+    font-size: 23px;
+}
+
+.benefits {
+    width: 111px;
+    height: 111px;
+}
+
+.specs-title {
+
+    font-size: 32px;
+    font-weight: 700;
+
+}
+
+.callback-2 {
+    display: flex;
+    justify-content: center;
+}
+
+.footer-text {
+    font-size: 30px;
+    color: white;
+    font-weight: 500;
+}
+
+.phone-wrapper {
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+.phone-input {
+    display: flex;
+    align-items: center;
+    border: 2px solid #000;
+    padding: 18px 20px;
+    border-radius: 50px;
+    gap: 12px;
+}
+
+.phone-flag img {
+    width: 24px;
+    height: 18px;
+    border-radius: 4px;
+}
+
+.header-right {
+    gap: 48px !important;
+}
+
+.phone-prefix {
+
+    margin-right: -8px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+}
+
+.phone-field {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-weight: 600;
+    font-size: 18px;
+    width: 100%;
+}
+
+.scooter-img {
+    width: 600px;
+    height: 521px;
+}
+
+.author {
+    font-size: 20px;
+    color: white;
+}
+
+@media (max-width: 1200px) {
+    
+    .advantages-1 .col-lg-6 {
+        display: flex !important;
+        flex-direction: column;
+        align-items: stretch;
+        flex: 1 1 auto;  /* <— вот это ломает ограничение Bootstrap */
+    }
+
+    /* Растягиваем рамку внутри */
+    .advantages-1 .white-panel-3 {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto !important;
+        height: 100%;
+    }
+    .white-panel-3 {
+        flex-direction: column;
+        min-height: 190px;
+        padding: 25px 40px;
+        background: white;
+        border: 2px solid black;
+        display: flex;
+        justify-content: space-between;
+        line-height: 1.2;
+    
+    
+    }
+}
+
+@media (max-width: 991px) {
+    .header img {
+        width: 250px;
+    }
+    .panel-btn-2 {
+        border: 2px solid #000;
+        border-radius: 70px;
+        padding: 6px 20px;
+        font-weight: 600;
+        background: #fff;
+    }
+
+    .header-right {
+        gap: 30px !important;
+    }
+    
+
+    .dropdown {
+        margin-top: -5px !important;
+    }
+
+    #cityBtn {
+        font-size: 14px !important;
+        padding: 6px 8px !important;
+    }
+
+    .icon-btn img {
+        width: 38px !important;
+        height: 38px !important;
+    }
+
+    .purple-text {
+        font-size: 30px !important;
+    }
+
+    .price {
+        font-size: 30px !important;
+    }
+
+    .section-gap {
+        margin-top: 25px !important;
+    }
+
+    .purple-panel {
+        margin: 0 auto;
+        background: #A4A6EF;
+        padding: 30px 40px;
+        border-radius: 50px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+
+    .scooter-img {
+        width: 450px;
+    }
+
+    .black-text {
+        font-size: 30px;
+    }
+
+    .phone-field {
+        font-size: 16px;
+    }
+
+    .phone-prefix {
+        font-size: 16px;
+    }
+
+    .phone-input {
+        padding: 16px 16px;
+    }
+
+    .btn-book-3 {
+        display: flex;
+
+        font-size: 38px;
+        background: #A4A6EF;
+        color: white;
+        border: none;
+        padding: 18px 45px;
+        font-size: 24px;
+        border-radius: 50px;
+        cursor: pointer;
+        font-weight: 600;
+        letter-spacing: -1px;
+    }
+
+    .white-panel-6 {
+        flex-direction: column;
+        padding: 20px 35px;
+        background: white;
+        border: 2px solid black;
+        border-radius: 70px;
+        display: flex;
+        align-items: center;
+    }
+
+    .specs-title {
+        font-size: 30px;
+        font-weight: 700;
+    }
+
+    .spec-label {
+        margin-right: 10px;
+        font-size: 18px;
+    }
+
+    .spec-value {
+        margin-left: 10px;
+        font-size: 18px;
+    }
+
+    .spec-dots {
+        flex: 1;
+        border-bottom: 2px dotted #000;
+        margin: 10 px;
+        position: relative;
+        top: -3px;
+    }
+
+    .white-panel-2 {
+        flex-direction: column;
+        min-height: 190px;
+        padding: 20px 35px;
+        background: white;
+        border: 2px solid black;
+        border-radius: 70px;
+        display: flex;
+        justify-content: space-between;
+        line-height: 1.2;
+    }
+
+    .purple-text-2 {
+        color: white;
+        font-size: 24px;
+        font-weight: 600;
+        max-width: 700px;
+        line-height: 1.3;
+        letter-spacing: -1px;
+    }
+
+    .purple-panel-2 {
+        display: flex;
+        justify-content: center;
+        background: #A4A6EF;
+        padding: 20px 5px;
+        border-radius: 50px;
+    }
+
+    .specs-icon {
+        margin-top: 15px;
+    }
+
+    .white-panel-3 .spec-label {
+        margin-top: 15px;
+
+    }
+
+    .benefits {
+        width: 80px;
+        height: auto;
+    }
+
+    .advantages-1,
+    .advantages-2 {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .btn-base {
+        background: #A4A6EF;
+        color: white;
+        border: none;
+        padding: 20px 45px;
+        font-size: 31px;
+        border-radius: 50px;
+        cursor: pointer;
+        font-weight: 600;
+        letter-spacing: -1px;
+    }
+
+    .btn-base:hover {
+        opacity: 0.85;
+    }
+
+
+    .btn-book-2 {
+        padding: 20px 45px;
+        font-size: 28px;
+        border-radius: 45px;
+    }
+
+    .white-panel-2 {
+        min-height: 175px;
+        border-radius: 50px;
+
+    }
+
+    .author {
+        font-size: 14px;
+        color: white;
+    }
+
+    .footer-text {
+        font-size: 20px;
+        color: white;
+        font-weight: 500;
+        top: -50px;
+    }
+
+}
+
+
+
+
+@media (max-width: 768px) {
+    .header img {
+        width: 155px;
+    }
+
+    .header-right {
+        gap: 10px !important;
+    }
+    .panel-btn-2 {
+        border: 2px solid #000;
+        border-radius: 70px;
+        padding: 4px 18px;
+        font-weight: 600;
+        background: #fff;
+    }
+    
+
+    .dropdown {
+        margin-top: -5px !important;
+    }
+
+    #cityBtn {
+        font-size: 14px !important;
+        padding: 6px 8px !important;
+    }
+
+    .icon-btn img {
+        width: 38px !important;
+        height: 38px !important;
+    }
+
+    .purple-text {
+        font-size: 24px !important;
+    }
+
+    .price {
+        font-size: 24px !important;
+    }
+
+    .section-gap {
+        margin-top: 20px !important;
+    }
+
+    .purple-panel {
+        margin: 0 auto;
+        background: #A4A6EF;
+        padding: 30px 40px;
+        border-radius: 50px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .scooter {
+        width: 350px;
+    }
+
+    .scooter-img {
+        width: 400px;
+    }
+
+    .black-text {
+        font-size: 24px;
+    }
+
+    .phone-field {
+        font-size: 16px;
+    }
+
+    .phone-prefix {
+        font-size: 16px;
+    }
+
+    .phone-input {
+        padding: 16px 16px;
+    }
+
+    .btn-book-3 {
+        display: flex;
+
+        font-size: 38px;
+        background: #A4A6EF;
+        color: white;
+        border: none;
+        padding: 18px 45px;
+        font-size: 24px;
+        border-radius: 50px;
+        cursor: pointer;
+        font-weight: 600;
+        letter-spacing: -1px;
+    }
+
+    .white-panel-6 {
+        flex-direction: column;
+        padding: 20px 35px;
+        background: white;
+        border: 2px solid black;
+        border-radius: 70px;
+        display: flex;
+        align-items: center;
+    }
+
+    .specs-title {
+        font-size: 24px;
+        font-weight: 700;
+    }
+
+    .spec-label {
+        margin-right: 10px;
+        font-size: 15px;
+    }
+
+    .spec-value {
+        margin-left: 10px;
+        font-size: 15px;
+    }
+
+    .spec-dots {
+        flex: 1;
+        border-bottom: 2px dotted #000;
+        margin: 10 px;
+        position: relative;
+        top: -3px;
+    }
+
+    .white-panel-2 {
+        flex-direction: column;
+        min-height: 190px;
+        padding: 20px 35px;
+        background: white;
+        border: 2px solid black;
+        border-radius: 70px;
+        display: flex;
+        justify-content: space-between;
+        line-height: 1.2;
+    }
+
+    .purple-text-2 {
+        color: white;
+        font-size: 24px;
+        font-weight: 600;
+        max-width: 700px;
+        line-height: 1.3;
+        letter-spacing: -1px;
+    }
+
+    .purple-panel-2 {
+        display: flex;
+        justify-content: center;
+        background: #A4A6EF;
+        padding: 20px 5px;
+        border-radius: 50px;
+    }
+
+    .specs-icon {
+        margin-top: 15px;
+    }
+
+    .white-panel-3 .spec-label {
+        margin-top: 15px;
+
+    }
+
+    .benefits {
+        width: 80px;
+        height: auto;
+    }
+
+    .advantages-1,
+    .advantages-2 {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .btn-base {
+        background: #A4A6EF;
+        color: white;
+        border: none;
+        padding: 20px 45px;
+        font-size: 31px;
+        border-radius: 50px;
+        cursor: pointer;
+        font-weight: 600;
+        letter-spacing: -1px;
+    }
+
+    .btn-base:hover {
+        opacity: 0.85;
+    }
+
+
+    .btn-book-2 {
+        padding: 20px 45px;
+        font-size: 28px;
+        border-radius: 45px;
+    }
+
+    .white-panel-2 {
+        min-height: 175px;
+        border-radius: 50px;
+
+    }
+
+    .author {
+        font-size: 14px;
+        color: white;
+    }
+
+    .footer-text {
+        font-size: 20px;
+        color: white;
+        font-weight: 500;
+        top: -50px;
+    }
+}
+
+@media (max-width: 530px) {
+    .header img {
+        width: 155px;
+    }
+
+    .header-right {
+        gap: 10px !important;
+    }
+    .panel-btn-2 {
+        border: 2px solid #000;
+        border-radius: 70px;
+        padding: 4px 18px;
+        font-weight: 600;
+        background: #fff;
+    }
+    
+
+    .dropdown {
+        margin-top: -5px !important;
+    }
+
+    #cityBtn {
+        font-size: 14px !important;
+        padding: 6px 8px !important;
+    }
+
+    .icon-btn img {
+        width: 38px !important;
+        height: 38px !important;
+    }
+
+    .purple-text {
+        font-size: 24px !important;
+    }
+
+    .price {
+        font-size: 24px !important;
+    }
+
+    .section-gap {
+        margin-top: 20px !important;
+    }
+
+    .purple-panel {
+        margin: 0 auto;
+        background: #A4A6EF;
+        padding: 30px 40px;
+        border-radius: 50px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .scooter {
+        width: 350px;
+    }
+
+    .scooter-img {
+        width: 400px;
+    }
+
+    .black-text {
+        font-size: 24px;
+    }
+
+    .phone-field {
+        font-size: 16px;
+    }
+
+    .phone-prefix {
+        font-size: 16px;
+    }
+
+    .phone-input {
+        padding: 16px 16px;
+    }
+
+    .btn-book-3 {
+        display: flex;
+
+        font-size: 38px;
+        background: #A4A6EF;
+        color: white;
+        border: none;
+        padding: 18px 45px;
+        font-size: 24px;
+        border-radius: 50px;
+        cursor: pointer;
+        font-weight: 600;
+        letter-spacing: -1px;
+    }
+
+    .white-panel-6 {
+        flex-direction: column;
+        padding: 20px 35px;
+        background: white;
+        border: 2px solid black;
+        border-radius: 70px;
+        display: flex;
+        align-items: center;
+    }
+
+    .specs-title {
+        font-size: 24px;
+        font-weight: 700;
+    }
+
+    .spec-label {
+        margin-right: 10px;
+        font-size: 15px;
+    }
+
+    .spec-value {
+        margin-left: 10px;
+        font-size: 15px;
+    }
+
+    .spec-dots {
+        flex: 1;
+        border-bottom: 2px dotted #000;
+        margin: 10 px;
+        position: relative;
+        top: -3px;
+    }
+
+    .white-panel-2 {
+        flex-direction: column;
+        min-height: 190px;
+        padding: 20px 35px;
+        background: white;
+        border: 2px solid black;
+        border-radius: 70px;
+        display: flex;
+        justify-content: space-between;
+        line-height: 1.2;
+    }
+
+    .purple-text-2 {
+        color: white;
+        font-size: 24px;
+        font-weight: 600;
+        max-width: 700px;
+        line-height: 1.3;
+        letter-spacing: -1px;
+    }
+
+    .purple-panel-2 {
+        display: flex;
+        justify-content: center;
+        background: #A4A6EF;
+        padding: 20px 5px;
+        border-radius: 50px;
+    }
+
+    .specs-icon {
+        margin-top: 15px;
+    }
+
+    .white-panel-3 .spec-label {
+        margin-top: 15px;
+
+    }
+
+    .benefits {
+        width: 80px;
+        height: auto;
+    }
+
+    .advantages-1,
+    .advantages-2 {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .btn-base {
+        background: #A4A6EF;
+        color: white;
+        border: none;
+        padding: 20px 45px;
+        font-size: 31px;
+        border-radius: 50px;
+        cursor: pointer;
+        font-weight: 600;
+        letter-spacing: -1px;
+    }
+
+    .btn-base:hover {
+        opacity: 0.85;
+    }
+
+
+    .btn-book-2 {
+        padding: 20px 45px;
+        font-size: 28px;
+        border-radius: 45px;
+    }
+
+    .white-panel-2 {
+        min-height: 175px;
+        border-radius: 50px;
+
+    }
+
+    .author {
+        font-size: 14px;
+        color: white;
+    }
+
+    .footer-text {
+        font-size: 20px;
+        color: white;
+        font-weight: 500;
+        top: -50px;
+    }
+}
+
+
+
+
